@@ -1,9 +1,9 @@
 {
   "type": "commonjs",
   "scripts": {
-    "start": "nodemon ./dist/index.js",
-    "dev": "nodemon ./src/index.ts",
-    "build": "tsc -p ."
+    "start": "node init && nodemon ./dist/index.js",
+    "dev": "node init && nodemon ./src/index.ts",
+    "build": "node init && tsc -p ."
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
